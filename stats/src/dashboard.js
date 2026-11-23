@@ -216,20 +216,31 @@ function flag(code) {
   return String.fromCodePoint(...[...code].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65)) + ' ';
 }
 
-function table(rows, columns, { label, weight = 'visits', empty = 'Nothing yet.' }) {
+function table(rows, columns, { label, weight = 'visits', empty = 'Nothing yet.', cap = 0 } = {}) {
   if (!rows.length) return `<p class="muted small">${empty}</p>`;
   const max = Math.max(...rows.map((r) => r[weight] || 0), 1);
   const head = `<tr><th>${esc(label)}</th>${columns.map((c) => `<th>${esc(c.title)}</th>`).join('')}</tr>`;
-  const body = rows
-    .map((r) => {
-      const w = Math.round(((r[weight] || 0) / max) * 100);
-      return `<tr><td style="--w:${w}%"><span>${r.label}</span></td>${columns
-        .map((c) => `<td>${esc(c.value(r))}</td>`)
-        .join('')}</tr>`;
-    })
-    .join('');
-  return `<table>${head}${body}</table>`;
+  const rowHtml = (r) => {
+    const w = Math.round(((r[weight] || 0) / max) * 100);
+    return `<tr><td style="--w:${w}%"><span>${r.label}</span></td>${columns
+      .map((c) => `<td>${esc(c.value(r))}</td>`)
+      .join('')}</tr>`;
+  };
+  if (cap > 0 && rows.length > cap) {
+    const top = rows.slice(0, cap).map(rowHtml).join('');
+    const rest = rows.slice(cap).map(rowHtml).join('');
+    return `<table>${head}${top}</table><details class="more-rows"><summary>Show all ${rows.length}</summary><table>${rest}</table></details>`;
+  }
+  return `<table>${head}${rows.map(rowHtml).join('')}</table>`;
 }
+
+function drawer(title, body, { count = '', first = false } = {}) {
+  const cls = first ? 'drawer first-drawer' : 'drawer';
+  const badge = count ? `<span class="count">${esc(count)}</span>` : '';
+  return `<details class="${cls}"><summary>${esc(title)}${badge}</summary><div class="drawer-body">${body}</div></details>`;
+}
+
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 /** A dashboard URL with the current range and filters, changed by `next`. */
 export function link(s, next = {}) {
@@ -336,19 +347,70 @@ export function render(s, { site, now }) {
     s.filter.path &&
       `<a class="chip" href="${esc(link(s, { path: null }))}">${esc(s.filter.path)} <span aria-label="remove">✕</span></a>`,
   ].filter(Boolean);
+  const clearAll =
+    s.filter.country && s.filter.path
+      ? `<a class="chip-clear" href="${esc(link(s, { country: null, path: null }))}">Clear</a>`
+      : '';
   const versus = s.days === 1 ? 'yesterday' : `the ${s.days} days before`;
+
+  const countriesTable = table(
+    s.countries.map((r) => ({
+      ...r,
+      label: /^[A-Z]{2}$/.test(r.name)
+        ? `<a href="${esc(link(s, { country: r.name }))}">${flag(r.name)}${esc(countryName(r.name))}</a>`
+        : esc(countryName(r.name)),
+    })),
+    [{ title: 'visits', value: (r) => r.visits }],
+    { label: 'Country' },
+  );
+  const citiesTable = table(
+    s.cities.map((r) => ({ ...r, label: `${flag(r.country)}${esc(r.city)}` })),
+    [{ title: 'visits', value: (r) => r.visits }],
+    { label: 'City' },
+  );
+  const geoSection = s.filter.country
+    ? drawer('Cities', citiesTable, { count: String(s.cities.length), first: true })
+    : drawer(
+        'Geography',
+        `<div class="split"><div><h3>Countries</h3>${countriesTable}</div><div><h3>Cities</h3>${citiesTable}</div></div>`,
+        { count: `${plural(s.countries.length, 'country', 'countries')}, ${plural(s.cities.length, 'city', 'cities')}`, first: true },
+      );
+
+  const outboundSection = s.outbound.length
+    ? drawer(
+        `Outbound links (${s.outbound.length})`,
+        table(
+          s.outbound.map((r) => ({ ...r, label: esc(r.name) })),
+          [
+            { title: 'clicks', value: (r) => r.clicks },
+            { title: 'visits', value: (r) => r.visits },
+          ],
+          { label: 'Link', weight: 'clicks' },
+        ),
+      )
+    : '';
+
+  const devicesBody = `<div class="split"><div><h3>Devices</h3>${table(
+    s.devices.map((r) => ({ ...r, label: esc(r.name) })),
+    [{ title: 'visits', value: (r) => r.visits }],
+    { label: 'Device' },
+  )}</div><div><h3>Browsers</h3>${table(
+    s.browsers.map((r) => ({ ...r, label: esc(r.name) })),
+    [{ title: 'visits', value: (r) => r.visits }],
+    { label: 'Browser' },
+  )}</div></div>`;
 
   const body = `
   <h1>${esc(site)}</h1>
   <nav class="ranges" aria-label="Range">${ranges}</nav>
-  ${chips.length ? `<p class="chips">Showing only ${chips.join(' ')}</p>` : ''}
+  ${chips.length ? `<div class="chips"><span>Showing only</span>${chips.join('')}${clearAll}</div>` : ''}
   <div class="tiles">
     ${tile(t.views, 'page views', change(t.views, b.views))}
     ${tile(t.visits, 'visits', change(t.visits, b.visits))}
     ${tile(fmtSeconds(t.seconds), 'avg time on a page')}
     ${tile(fmtPercent(t.read), 'read to the end')}
   </div>
-  <p class="muted small">A visit is one person on one day. Today counts as a day. Change is against ${versus}.</p>
+  <p class="muted small">Change is against ${versus}.</p>
 
   <h2>Where readers are</h2>
   ${worldMap(s)}
@@ -364,60 +426,21 @@ export function render(s, { site, now }) {
       { title: 'time', value: (r) => fmtSeconds(r.seconds) },
       { title: 'read', value: (r) => fmtPercent(r.read) },
     ],
-    { label: 'Page', weight: 'views' },
+    { label: 'Page', weight: 'views', cap: 8 },
   )}
-  <p class="muted small">Time is how long the page was on screen; read is the share of views scrolled to the end. Tap a page to see only its readers.</p>
-
-  <h2>Links clicked off the site</h2>
-  ${table(
-    s.outbound.map((r) => ({ ...r, label: esc(r.name) })),
-    [
-      { title: 'clicks', value: (r) => r.clicks },
-      { title: 'visits', value: (r) => r.visits },
-    ],
-    { label: 'Link', weight: 'clicks', empty: 'No clicks yet.' },
-  )}
+  <p class="muted small">Tap a page to filter.</p>
 
   <h2>Where visits came from</h2>
   ${table(
     s.sources.map((r) => ({ ...r, label: esc(r.name) })),
     [{ title: 'visits', value: (r) => r.visits }],
-    { label: 'Source' },
+    { label: 'Source', cap: 8 },
   )}
 
-  <h2>Countries</h2>
-  ${table(
-    s.countries.map((r) => ({
-      ...r,
-      label: /^[A-Z]{2}$/.test(r.name)
-        ? `<a href="${esc(link(s, { country: r.name }))}">${flag(r.name)}${esc(countryName(r.name))}</a>`
-        : esc(countryName(r.name)),
-    })),
-    [{ title: 'visits', value: (r) => r.visits }],
-    { label: 'Country' },
-  )}
-
-  <h2>Cities</h2>
-  ${table(
-    s.cities.map((r) => ({ ...r, label: `${flag(r.country)}${esc(r.city)}` })),
-    [{ title: 'visits', value: (r) => r.visits }],
-    { label: 'City' },
-  )}
-
-  <h2>Devices</h2>
-  ${table(
-    s.devices.map((r) => ({ ...r, label: esc(r.name) })),
-    [{ title: 'visits', value: (r) => r.visits }],
-    { label: 'Device' },
-  )}
-  ${table(
-    s.browsers.map((r) => ({ ...r, label: esc(r.name) })),
-    [{ title: 'visits', value: (r) => r.visits }],
-    { label: 'Browser' },
-  )}
-
-  <h2>Latest visits</h2>
-  ${visitList(s.visits, s.tz, now)}
+  ${geoSection}
+  ${outboundSection}
+  ${drawer('Devices & browsers', devicesBody)}
+  ${drawer(`Latest visits (${s.visits.length})`, visitList(s.visits, s.tz, now))}
 
   <footer>
     <span>Times in ${esc(s.tz)}</span>
