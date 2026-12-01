@@ -14,5 +14,8 @@
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2",
     "wrangler": "4.162.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
