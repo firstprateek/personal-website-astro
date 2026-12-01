@@ -28,6 +28,13 @@ process.env.ASTRO_TELEMETRY_DISABLED = '1';
  */
 const serifFile = (v) => `@fontsource/source-serif-4/files/source-serif-4-latin-${v}.woff2`;
 
+// fetch/beacon targets: the stats Worker and the contact Worker (either may be
+// unset, as in the fixture config).
+const connectSources = [
+  "'self'",
+  ...[SITE.stats.endpoint, SITE.contact.endpoint].filter(Boolean).map((u) => new URL(u).origin),
+];
+
 export default defineConfig({
   site: SITE.url,
   // A project site on GitHub Pages lives under /<repo>/; a custom domain at /.
@@ -41,6 +48,34 @@ export default defineConfig({
     },
   },
   devToolbar: { enabled: false },
+  // GitHub Pages cannot send headers, so Astro emits the policy as a <meta>
+  // tag with hashes for every inline script and style it renders. frame-ancestors,
+  // report-uri and sandbox are ignored in a meta tag, so they are left out.
+  security: {
+    csp: {
+      directives: [
+        "default-src 'self'",
+        "img-src 'self' data:",
+        "font-src 'self'",
+        "media-src 'self'",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+        "frame-src https://challenges.cloudflare.com",
+        // Shiki writes colours as style="--shiki-light:..." on code tokens. Astro
+        // cannot hash style attributes, so they are allowed on attributes only;
+        // style elements stay on hashes, and attribute styles cannot run script.
+        `connect-src ${connectSources.join(' ')}`,
+      ],
+      styleDirective: {
+        resources: [
+          { resource: "'self'", kind: 'element' },
+          { resource: "'unsafe-inline'", kind: 'attribute' },
+        ],
+      },
+      scriptDirective: { resources: ["'self'", 'https://challenges.cloudflare.com'] },
+    },
+  },
   build: {
     // Provably no render-blocking stylesheet: inline every one, not just <4kB.
     inlineStylesheets: 'always',
