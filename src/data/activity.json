@@ -6,61 +6,61 @@
       "url": "https://github.com/firstprateek/duet",
       "commits": [
         {
+          "date": "2026-12-02",
+          "title": "Security: bump cookie to 0.18.3 (lockfile only) (#12)",
+          "url": "https://github.com/firstprateek/duet/commit/62f0054620c2899c50d1eba47d4a28c63f57cbc7"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Remove polynomial-time regexes from merchant cleaning, URL and amount parsing (CodeQL js/polynomial…",
+          "url": "https://github.com/firstprateek/duet/commit/2a69793a701cc68692137c1af2297d94649aeeb1"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "security/glib tauri update (#11)",
+          "url": "https://github.com/firstprateek/duet/commit/bc4664a8fd06096ec4439a9c4e5c3964efe35f50"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "chore(deps): bump certifi, @vitest/mocker, rustls to patched versions (#10)",
+          "url": "https://github.com/firstprateek/duet/commit/44ba1ba3da7e0e957f1c884d98b05231cb5bf703"
+        },
+        {
           "date": "2026-11-15",
           "title": "Audit fixes: SHA-pin actions, scope permissions, bump vite/source-map-js (#9)",
           "url": "https://github.com/firstprateek/duet/commit/85093bf3588fa83307dfa54763c1188509e96ccb"
-        },
-        {
-          "date": "2026-09-26",
-          "title": "chore(site): keep the hero's chips off the screenshot's words (#6)",
-          "url": "https://github.com/firstprateek/duet/commit/7280140451d47b99d28647c761c514c2ba6b5b8a"
-        },
-        {
-          "date": "2026-09-26",
-          "title": "ci: sign releases with Duet's self-signed certificate by name (#5)",
-          "url": "https://github.com/firstprateek/duet/commit/36f9e937797ca119fe085b4a7ca0626febd68fcc"
-        },
-        {
-          "date": "2026-09-26",
-          "title": "chore: let Release Please lay out the files it bumps (#4)",
-          "url": "https://github.com/firstprateek/duet/commit/2bda309ecf16c67a018ebff77ad32bb2899f505f"
-        },
-        {
-          "date": "2026-09-26",
-          "title": "chore: start releases at 0.1.0 (#3)",
-          "url": "https://github.com/firstprateek/duet/commit/f1b55956a72c615824c4146616033d340fb1ce3d"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-02",
+          "number": 12,
+          "title": "Security: bump cookie to 0.18.3 (lockfile only)",
+          "url": "https://github.com/firstprateek/duet/pull/12"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 13,
+          "title": "Fix CodeQL polynomial-redos alerts",
+          "url": "https://github.com/firstprateek/duet/pull/13"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 11,
+          "title": "security/glib tauri update",
+          "url": "https://github.com/firstprateek/duet/pull/11"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 10,
+          "title": "Security: fix Dependabot alerts (certifi, @vitest/mocker, rustls)",
+          "url": "https://github.com/firstprateek/duet/pull/10"
+        },
         {
           "date": "2026-11-15",
           "number": 9,
           "title": "Audit fixes: SHA-pin actions, scope permissions, bump vite/source-map-js",
           "url": "https://github.com/firstprateek/duet/pull/9"
-        },
-        {
-          "date": "2026-09-26",
-          "number": 6,
-          "title": "fix(site): keep the hero's chips off the screenshot's words",
-          "url": "https://github.com/firstprateek/duet/pull/6"
-        },
-        {
-          "date": "2026-09-26",
-          "number": 5,
-          "title": "ci: sign releases with Duet's self-signed certificate by name",
-          "url": "https://github.com/firstprateek/duet/pull/5"
-        },
-        {
-          "date": "2026-09-26",
-          "number": 4,
-          "title": "chore: let Release Please lay out the files it bumps",
-          "url": "https://github.com/firstprateek/duet/pull/4"
-        },
-        {
-          "date": "2026-09-26",
-          "number": 3,
-          "title": "chore: start releases at 0.1.0",
-          "url": "https://github.com/firstprateek/duet/pull/3"
         }
       ],
       "releases": [
@@ -104,6 +104,21 @@
       "url": "https://github.com/firstprateek/i-inc",
       "commits": [
         {
+          "date": "2026-12-02",
+          "title": "Security: bump cookie to 0.18.3; least-privilege rust-check permissions (#151)",
+          "url": "https://github.com/firstprateek/i-inc/commit/c44493dc878de88dd0df52cb8f74480bac4ab522"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Fix CodeQL alerts: linear-time regexes, non-predictable demo session ids (#152)",
+          "url": "https://github.com/firstprateek/i-inc/commit/2d938f28c1bcd04c804d69d81839150d571792c1"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Update Tauri stack in Cargo.lock to move glib to 0.22 (GHSA-wrw7-89jp-8q8g) (#148)",
+          "url": "https://github.com/firstprateek/i-inc/commit/ec5ed5183b78cb67e605438568192a312c9961c8"
+        },
+        {
           "date": "2026-11-15",
           "title": "docs: record the #26 reviewer check passing on the mini (#147)",
           "url": "https://github.com/firstprateek/i-inc/commit/cb990424462402c6b9a33379a943c88ce90643d1"
@@ -112,24 +127,27 @@
           "date": "2026-11-15",
           "title": "chore: add GNU Affero General Public License v3.0 (#146)",
           "url": "https://github.com/firstprateek/i-inc/commit/3017b36893e2ab9e7b47579facf762f14b13d889"
-        },
-        {
-          "date": "2026-11-15",
-          "title": "fix(daemon): a URL's user name alone is no credential, unless it is a token (#132)",
-          "url": "https://github.com/firstprateek/i-inc/commit/0b75e87b1fb502d532e21c16e3d91e183f670647"
-        },
-        {
-          "date": "2026-11-15",
-          "title": "fix(web): no tab stores a draft after a sign-out until the owner signs back in (#143)",
-          "url": "https://github.com/firstprateek/i-inc/commit/f41c5fae22571fbbec6c84373a67f2c3276e6939"
-        },
-        {
-          "date": "2026-11-15",
-          "title": "fix: honest ticket states after a plan change, without a push, and after an answer (#145)",
-          "url": "https://github.com/firstprateek/i-inc/commit/5d86905ca657a6e00179a0c228320493c474dc30"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-02",
+          "number": 151,
+          "title": "Security: bump cookie to 0.18.3; least-privilege rust-check permissions",
+          "url": "https://github.com/firstprateek/i-inc/pull/151"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 152,
+          "title": "Fix CodeQL alerts (ReDoS, insecure randomness)",
+          "url": "https://github.com/firstprateek/i-inc/pull/152"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 148,
+          "title": "Update Tauri stack in Cargo.lock to move glib to 0.22 (GHSA-wrw7-89jp-8q8g)",
+          "url": "https://github.com/firstprateek/i-inc/pull/148"
+        },
         {
           "date": "2026-11-15",
           "number": 147,
@@ -141,24 +159,6 @@
           "number": 146,
           "title": "Add GNU Affero General Public License v3.0",
           "url": "https://github.com/firstprateek/i-inc/pull/146"
-        },
-        {
-          "date": "2026-11-15",
-          "number": 132,
-          "title": "fix(daemon): a URL's user name alone is no credential, unless it is a token",
-          "url": "https://github.com/firstprateek/i-inc/pull/132"
-        },
-        {
-          "date": "2026-11-15",
-          "number": 143,
-          "title": "fix(web): no tab stores a draft after a sign-out until the owner signs back in",
-          "url": "https://github.com/firstprateek/i-inc/pull/143"
-        },
-        {
-          "date": "2026-11-15",
-          "number": 145,
-          "title": "fix: honest ticket states after a plan change, without a push, and after an answer",
-          "url": "https://github.com/firstprateek/i-inc/pull/145"
         }
       ],
       "releases": []
@@ -169,6 +169,21 @@
       "url": "https://github.com/firstprateek/neon-swarm",
       "commits": [
         {
+          "date": "2026-12-01",
+          "title": "Render startup error via text nodes instead of innerHTML (CodeQL js/xss-through-exception) (#7)",
+          "url": "https://github.com/firstprateek/neon-swarm/commit/b8eb4b364e8d36ac33fa9c6b593e3a588e18c063"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "fix(deps): npm audit fix (cross-spawn GHSA-ghv9-86vm-4v8m) (#6)",
+          "url": "https://github.com/firstprateek/neon-swarm/commit/4d1e51676a31fca6aa4684959dd55ec129084e14"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Fix Dependabot npm alerts (#4)",
+          "url": "https://github.com/firstprateek/neon-swarm/commit/efd024cd12d8ac38c67d268066ef4db5b423f56a"
+        },
+        {
           "date": "2026-11-15",
           "title": "chore: add MIT License (#2)",
           "url": "https://github.com/firstprateek/neon-swarm/commit/db89e0727b2b615564a7363ad8da33740b909ba3"
@@ -177,24 +192,27 @@
           "date": "2026-11-15",
           "title": "Audit fixes: repo-relative doc paths, clear high npm vulns (#1)",
           "url": "https://github.com/firstprateek/neon-swarm/commit/140275bde2534ac883d8a23f6d10506d374c5506"
-        },
-        {
-          "date": "2026-11-11",
-          "title": "Fix invisible swarm after restart, quality governor, unsaved quit runs, shared RNG stream",
-          "url": "https://github.com/firstprateek/neon-swarm/commit/885df04887706d410f580a3798ef22db7f89314d"
-        },
-        {
-          "date": "2026-07-02",
-          "title": "Add ESLint (flat config) + wire lint/typecheck gate into the Pages deploy",
-          "url": "https://github.com/firstprateek/neon-swarm/commit/554e58b522cdb450e475752fc4a4341493bd1a52"
-        },
-        {
-          "date": "2026-07-02",
-          "title": "README: FOG & HAZE opt-in, meta-progression, correct manual-mode mouse bindings, test count 292",
-          "url": "https://github.com/firstprateek/neon-swarm/commit/6269b00276568b2ea3bf2a6e37cdf3359220f765"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-01",
+          "number": 7,
+          "title": "Fix CodeQL xss-through-exception in startup error",
+          "url": "https://github.com/firstprateek/neon-swarm/pull/7"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 6,
+          "title": "fix(deps): patch cross-spawn (GHSA-ghv9-86vm-4v8m)",
+          "url": "https://github.com/firstprateek/neon-swarm/pull/6"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 4,
+          "title": "Fix Dependabot npm security alerts",
+          "url": "https://github.com/firstprateek/neon-swarm/pull/4"
+        },
         {
           "date": "2026-11-15",
           "number": 2,
@@ -216,6 +234,16 @@
       "url": "https://github.com/firstprateek/orrery",
       "commits": [
         {
+          "date": "2026-12-02",
+          "title": "ci: add least-privilege permissions (contents: read) (#35)",
+          "url": "https://github.com/firstprateek/orrery/commit/b8aaea57baa483d15764a259c40d50b73e7f8fc7"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Fix CodeQL unvalidated-dynamic-method-call in system loader (#36)",
+          "url": "https://github.com/firstprateek/orrery/commit/38dfc9883c491468bbc96658659eb1bf1ac9d8c1"
+        },
+        {
           "date": "2026-11-18",
           "title": "Light-speed jump between star systems (#34)",
           "url": "https://github.com/firstprateek/orrery/commit/997eda4dd0d6e4a0beb19d12238078d5946816f8"
@@ -229,19 +257,21 @@
           "date": "2026-11-18",
           "title": "Visit other star systems; sky guide with distances (#32)",
           "url": "https://github.com/firstprateek/orrery/commit/0bdb47f826cc9c9c6e993c220eae36b414768d72"
-        },
-        {
-          "date": "2026-11-17",
-          "title": "Agents act as the owner; nothing in Orrery needs approval (#31)",
-          "url": "https://github.com/firstprateek/orrery/commit/73f0c6b3c78bbe9d17a1610e879275de7012566f"
-        },
-        {
-          "date": "2026-11-17",
-          "title": "Adopt agent-git-workflow (bot mode) (#30)",
-          "url": "https://github.com/firstprateek/orrery/commit/f40714c9d5d972ab6d612ccf39515c28128bff48"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-02",
+          "number": 35,
+          "title": "ci: add least-privilege permissions (contents: read)",
+          "url": "https://github.com/firstprateek/orrery/pull/35"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 36,
+          "title": "Fix CodeQL unvalidated-dynamic-method-call in system loader",
+          "url": "https://github.com/firstprateek/orrery/pull/36"
+        },
         {
           "date": "2026-11-18",
           "number": 34,
@@ -259,18 +289,6 @@
           "number": 32,
           "title": "Visit other star systems; sky guide with distances",
           "url": "https://github.com/firstprateek/orrery/pull/32"
-        },
-        {
-          "date": "2026-11-17",
-          "number": 31,
-          "title": "Agents act as the owner; nothing in Orrery needs approval",
-          "url": "https://github.com/firstprateek/orrery/pull/31"
-        },
-        {
-          "date": "2026-11-17",
-          "number": 30,
-          "title": "Adopt agent-git-workflow (bot mode)",
-          "url": "https://github.com/firstprateek/orrery/pull/30"
         }
       ],
       "releases": []
@@ -346,32 +364,50 @@
       "url": "https://github.com/firstprateek/sparring",
       "commits": [
         {
-          "date": "2026-11-15",
-          "title": "chore: add GNU Affero General Public License v3.0 (#1)",
-          "url": "https://github.com/firstprateek/sparring/commit/f380627e97b9dec41cb418701a22ebedc271607f"
+          "date": "2026-12-02",
+          "title": "Replace paragraph textareas with CodeMirror 6 Live Preview and image support",
+          "url": "https://github.com/firstprateek/sparring/commit/f018dabbc8d9f5267866e17f6c7b7941c61255f9"
         },
         {
-          "date": "2026-11-15",
-          "title": "Record the M2 and M3 results and the first real publish",
-          "url": "https://github.com/firstprateek/sparring/commit/392f1aa9fa78b8846b0bd240090cc82827792997"
+          "date": "2026-12-02",
+          "title": "Least-privilege token for the rust-check workflow (#8)",
+          "url": "https://github.com/firstprateek/sparring/commit/89dca0c071c23588d4264c865eda5fc9df2ee109"
         },
         {
-          "date": "2026-11-15",
-          "title": "New version line follows the room into the interview and back; a bigger tap target on phones",
-          "url": "https://github.com/firstprateek/sparring/commit/0f9798d5dc662c7e5eab2950e448aca87d8e65f0"
+          "date": "2026-12-02",
+          "title": "Launcher: fall back across servers, clearer connect and failure states (#6)",
+          "url": "https://github.com/firstprateek/sparring/commit/9ae645f58a2d0339b89895c785c000fd60f6b182"
         },
         {
-          "date": "2026-11-15",
-          "title": "New version notice at the right end of the head",
-          "url": "https://github.com/firstprateek/sparring/commit/11d9ab18a73eda1cd9cc1d9fbd822033bff19c31"
+          "date": "2026-12-01",
+          "title": "Update Tauri stack in Cargo.lock to move glib to 0.22 (GHSA-wrw7-89jp-8q8g) (#2)",
+          "url": "https://github.com/firstprateek/sparring/commit/fe59cce31c259e904a897d4d8190fe12f0a7cf6b"
         },
         {
-          "date": "2026-11-15",
-          "title": "Desktop updater: a silent check also needs the bundle folder writable",
-          "url": "https://github.com/firstprateek/sparring/commit/79fa5eb335f16c5ad935f1fa8c427edf72cf5a79"
+          "date": "2026-12-01",
+          "title": "Simplify Sparring UX across login, home, room, phone interview, and publish",
+          "url": "https://github.com/firstprateek/sparring/commit/ec419f89384bfd679eff0b1a5256b23fe179ceb2"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-02",
+          "number": 8,
+          "title": "Least-privilege token for rust-check workflow",
+          "url": "https://github.com/firstprateek/sparring/pull/8"
+        },
+        {
+          "date": "2026-12-02",
+          "number": 6,
+          "title": "Launcher: fall back across servers, clearer connect and failure states",
+          "url": "https://github.com/firstprateek/sparring/pull/6"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 2,
+          "title": "Update Tauri stack in Cargo.lock to move glib to 0.22 (GHSA-wrw7-89jp-8q8g)",
+          "url": "https://github.com/firstprateek/sparring/pull/2"
+        },
         {
           "date": "2026-11-15",
           "number": 1,
@@ -387,6 +423,21 @@
       "url": "https://github.com/firstprateek/vastu",
       "commits": [
         {
+          "date": "2026-12-01",
+          "title": "Escape backslashes before pipes in llms.txt table cells (CodeQL js/incomplete-sanitization) (#5)",
+          "url": "https://github.com/firstprateek/vastu/commit/d021949e3de2c64be8942322ee61bf5d89a7ada9"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Override style-dictionary's glob to ^15 (patched minimatch 11) (#4)",
+          "url": "https://github.com/firstprateek/vastu/commit/8680da9d72a80fe4a49bba86f88e00096cd52c9d"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "fix(deps): update typescript-eslint and cross-spawn (minimatch, GHSA-ghv9-86vm-4v8m) (#3)",
+          "url": "https://github.com/firstprateek/vastu/commit/fee044890585ba7039a73458a7a53a902ff85446"
+        },
+        {
           "date": "2026-11-18",
           "title": "Design doc: M4 done, old widget repos private and archived, packages deprecated",
           "url": "https://github.com/firstprateek/vastu/commit/c2eb4cf729973ef81c804166c493e8c2bb5d519a"
@@ -395,24 +446,27 @@
           "date": "2026-11-18",
           "title": "Design doc: how the first trusted-publishing release went",
           "url": "https://github.com/firstprateek/vastu/commit/0168278be6847096c2f684939c6323f3d4ea961e"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Version 1.1.0",
-          "url": "https://github.com/firstprateek/vastu/commit/f166d648d5089c6d2c588bf79b91c7414635a7d6"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Merge M4: rebuild the 2023 widgets as va-navbar, va-poll and va-bar-chart (#1)",
-          "url": "https://github.com/firstprateek/vastu/commit/1d04040f68c1f73d61ca07d4c4c5bc0da326f9f5"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Fix what the pre-merge review found in the M4 components",
-          "url": "https://github.com/firstprateek/vastu/commit/2ed410539bdc810abd165b58117f335658990b17"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-01",
+          "number": 5,
+          "title": "Fix CodeQL incomplete-sanitization in llms.txt tables",
+          "url": "https://github.com/firstprateek/vastu/pull/5"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 4,
+          "title": "Security: override @bundled-es-modules/glob>glob to ^15",
+          "url": "https://github.com/firstprateek/vastu/pull/4"
+        },
+        {
+          "date": "2026-12-01",
+          "number": 3,
+          "title": "fix(deps): patch cross-spawn and eslint-side minimatch",
+          "url": "https://github.com/firstprateek/vastu/pull/3"
+        },
         {
           "date": "2026-11-18",
           "number": 1,
