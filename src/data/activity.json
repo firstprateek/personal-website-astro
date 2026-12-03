@@ -78,6 +78,11 @@
       "url": "https://github.com/firstprateek/emotion-checkin",
       "commits": [
         {
+          "date": "2026-12-03",
+          "title": "Deploy on the Mac Studio: install deps, run tests, set up Tailscale Serve (#2)",
+          "url": "https://github.com/firstprateek/emotion-checkin/commit/40fc698c243eb4458b7fb1c80ce6c93e2e806c8c"
+        },
+        {
           "date": "2026-11-15",
           "title": "chore: add MIT License (#1)",
           "url": "https://github.com/firstprateek/emotion-checkin/commit/41058e634a6a38aa00a9ade48882172359866e43"
@@ -89,6 +94,12 @@
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-03",
+          "number": 2,
+          "title": "Deploy on the Mac Studio: install deps, run tests, set up Tailscale Serve",
+          "url": "https://github.com/firstprateek/emotion-checkin/pull/2"
+        },
         {
           "date": "2026-11-15",
           "number": 1,
