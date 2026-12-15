@@ -115,32 +115,38 @@
       "url": "https://github.com/firstprateek/i-inc",
       "commits": [
         {
-          "date": "2026-12-02",
-          "title": "Security: bump cookie to 0.18.3; least-privilege rust-check permissions (#151)",
-          "url": "https://github.com/firstprateek/i-inc/commit/c44493dc878de88dd0df52cb8f74480bac4ab522"
+          "date": "2026-12-14",
+          "title": "Merge pull request #153 from firstprateek/agy/recruiter-readme",
+          "url": "https://github.com/firstprateek/i-inc/commit/00c4cce317a34ac96d1d2d63b2fdd68e80f3ef1f"
         },
         {
-          "date": "2026-12-01",
-          "title": "Fix CodeQL alerts: linear-time regexes, non-predictable demo session ids (#152)",
-          "url": "https://github.com/firstprateek/i-inc/commit/2d938f28c1bcd04c804d69d81839150d571792c1"
+          "date": "2026-12-14",
+          "title": "docs: rename 'My role' to 'How it was built'",
+          "url": "https://github.com/firstprateek/i-inc/commit/5daca6b9cbca1f2143f48fd5ec6ff36f2bcbefc3"
         },
         {
-          "date": "2026-12-01",
-          "title": "Update Tauri stack in Cargo.lock to move glib to 0.22 (GHSA-wrw7-89jp-8q8g) (#148)",
-          "url": "https://github.com/firstprateek/i-inc/commit/ec5ed5183b78cb67e605438568192a312c9961c8"
+          "date": "2026-12-14",
+          "title": "docs: match the ticket screenshot's caption to the cropped image",
+          "url": "https://github.com/firstprateek/i-inc/commit/422a193705b058dfafffaf4effa60aeb57e1ff89"
         },
         {
-          "date": "2026-11-15",
-          "title": "docs: record the #26 reviewer check passing on the mini (#147)",
-          "url": "https://github.com/firstprateek/i-inc/commit/cb990424462402c6b9a33379a943c88ce90643d1"
+          "date": "2026-12-14",
+          "title": "docs: crop ticket-detail.png cleanly below Request changes at 2880x1760",
+          "url": "https://github.com/firstprateek/i-inc/commit/e68e723a0b767880a78e5138caafaaf7e35242c7"
         },
         {
-          "date": "2026-11-15",
-          "title": "chore: add GNU Affero General Public License v3.0 (#146)",
-          "url": "https://github.com/firstprateek/i-inc/commit/3017b36893e2ab9e7b47579facf762f14b13d889"
+          "date": "2026-12-14",
+          "title": "docs: retake screenshots at 2x and add Conversations hero shot",
+          "url": "https://github.com/firstprateek/i-inc/commit/fe4f48f44015bc47b714cdabf6ee8d58b676a122"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-14",
+          "number": 153,
+          "title": "docs: recruiter-ready README with demo screenshots and architecture",
+          "url": "https://github.com/firstprateek/i-inc/pull/153"
+        },
         {
           "date": "2026-12-02",
           "number": 151,
@@ -164,12 +170,6 @@
           "number": 147,
           "title": "docs: record the #26 reviewer check passing on the mini",
           "url": "https://github.com/firstprateek/i-inc/pull/147"
-        },
-        {
-          "date": "2026-11-15",
-          "number": 146,
-          "title": "Add GNU Affero General Public License v3.0",
-          "url": "https://github.com/firstprateek/i-inc/pull/146"
         }
       ],
       "releases": []
@@ -434,6 +434,21 @@
       "url": "https://github.com/firstprateek/vastu",
       "commits": [
         {
+          "date": "2026-12-14",
+          "title": "Merge pull request #7 from firstprateek/agy/recruiter-readme",
+          "url": "https://github.com/firstprateek/vastu/commit/7f8962d8dffbb2ff31679b9992b26e9c44644410"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "docs: tighten README claims, fix Try it snippet, add eval method and trade-offs",
+          "url": "https://github.com/firstprateek/vastu/commit/51c53ee28599ed2a39febdb22c719c62e22410f5"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "docs: recruiter-ready README with 2x visuals, Mermaid diagram, and verified numbers",
+          "url": "https://github.com/firstprateek/vastu/commit/076840df7d62f43baa8af142f6bdcf9c71d2bb7b"
+        },
+        {
           "date": "2026-12-01",
           "title": "Escape backslashes before pipes in llms.txt table cells (CodeQL js/incomplete-sanitization) (#5)",
           "url": "https://github.com/firstprateek/vastu/commit/d021949e3de2c64be8942322ee61bf5d89a7ada9"
@@ -442,24 +457,15 @@
           "date": "2026-12-01",
           "title": "Override style-dictionary's glob to ^15 (patched minimatch 11) (#4)",
           "url": "https://github.com/firstprateek/vastu/commit/8680da9d72a80fe4a49bba86f88e00096cd52c9d"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "fix(deps): update typescript-eslint and cross-spawn (minimatch, GHSA-ghv9-86vm-4v8m) (#3)",
-          "url": "https://github.com/firstprateek/vastu/commit/fee044890585ba7039a73458a7a53a902ff85446"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Design doc: M4 done, old widget repos private and archived, packages deprecated",
-          "url": "https://github.com/firstprateek/vastu/commit/c2eb4cf729973ef81c804166c493e8c2bb5d519a"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Design doc: how the first trusted-publishing release went",
-          "url": "https://github.com/firstprateek/vastu/commit/0168278be6847096c2f684939c6323f3d4ea961e"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-14",
+          "number": 7,
+          "title": "docs: recruiter-ready README with visuals, eval results, and verified numbers",
+          "url": "https://github.com/firstprateek/vastu/pull/7"
+        },
         {
           "date": "2026-12-01",
           "number": 5,
