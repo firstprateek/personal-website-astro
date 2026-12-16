@@ -434,6 +434,11 @@
       "url": "https://github.com/firstprateek/vastu",
       "commits": [
         {
+          "date": "2026-12-16",
+          "title": "Override css-what to ^8.1.0 (GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff) (#8)",
+          "url": "https://github.com/firstprateek/vastu/commit/37bae41491faca1800b5522752dabb325e8b0184"
+        },
+        {
           "date": "2026-12-14",
           "title": "Merge pull request #7 from firstprateek/agy/recruiter-readme",
           "url": "https://github.com/firstprateek/vastu/commit/7f8962d8dffbb2ff31679b9992b26e9c44644410"
@@ -452,14 +457,15 @@
           "date": "2026-12-01",
           "title": "Escape backslashes before pipes in llms.txt table cells (CodeQL js/incomplete-sanitization) (#5)",
           "url": "https://github.com/firstprateek/vastu/commit/d021949e3de2c64be8942322ee61bf5d89a7ada9"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Override style-dictionary's glob to ^15 (patched minimatch 11) (#4)",
-          "url": "https://github.com/firstprateek/vastu/commit/8680da9d72a80fe4a49bba86f88e00096cd52c9d"
         }
       ],
       "pulls": [
+        {
+          "date": "2026-12-16",
+          "number": 8,
+          "title": "Override css-what to ^8.1.0 (security)",
+          "url": "https://github.com/firstprateek/vastu/pull/8"
+        },
         {
           "date": "2026-12-14",
           "number": 7,
@@ -483,12 +489,6 @@
           "number": 3,
           "title": "fix(deps): patch cross-spawn and eslint-side minimatch",
           "url": "https://github.com/firstprateek/vastu/pull/3"
-        },
-        {
-          "date": "2026-11-18",
-          "number": 1,
-          "title": "M4: rebuild the 2023 widgets as va-navbar, va-poll and va-bar-chart",
-          "url": "https://github.com/firstprateek/vastu/pull/1"
         }
       ],
       "releases": []
